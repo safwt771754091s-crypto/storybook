@@ -44,7 +44,7 @@
     "valibot": "^1.4.0"
   },
   "devDependencies": {
-    "@modelcontextprotocol/sdk": "^1.22.0",
+    "@modelcontextprotocol/sdk": "^1.32.0",
     "@tmcp/transport-stdio": "^0.4.3",
     "react-docgen": "^8.0.2",
     "react-docgen-typescript": "^2.4.0",
